@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>CV – Lucas Requena</title>
+<!--
+  Source du CV PDF (assets/cv/CV-Lucas-Requena.pdf).
+  Même structure et même couleur que le CV d'origine (prune #542344, colonne #f1eff4).
+  Régénérer le PDF :
+  "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --no-pdf-header-footer --print-to-pdf="assets\cv\CV-Lucas-Requena.pdf" cv\cv.html
+-->
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  :root { --plum: #542344; --side: #f1eff4; --text: #2c221c; }
+  html, body { margin: 0; }
+  html { height: 296mm; overflow: hidden; }
+  body {
+    width: 210mm; height: 296mm; overflow: hidden;
+    font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif; font-size: 10pt; line-height: 1.22; color: var(--text);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    display: grid; grid-template-columns: 70mm 1fr;
+  }
+  a { color: inherit; }
+  .side { background: var(--side); margin-left: 5mm; padding: 4mm 6mm 6mm; }
+  .photo { display: block; width: 42mm; height: 47mm; object-fit: cover; margin: 0 auto 5mm; }
+  .side h2, .main h2 {
+    color: var(--plum); font-size: 13pt; letter-spacing: .1em; text-transform: uppercase; margin: 0 0 2.6mm;
+    padding-bottom: 1.3mm; border-bottom: 1.4pt solid var(--plum); font-weight: 700;
+  }
+  .side h2 { width: 92%; }
+  .side section { margin-bottom: 4.5mm; }
+  .item { margin-bottom: 2.4mm; }
+  .label { display: flex; align-items: center; gap: 2mm; color: var(--plum); font-weight: 700; }
+  .label svg { width: 4mm; height: 4mm; fill: var(--plum); flex: none; }
+  .side ul { margin: 0; padding-left: 5mm; }
+  .side li { margin-bottom: 1.4mm; }
+
+  .main { padding: 4mm 9mm 6mm 6mm; }
+  .banner { background: var(--plum); color: #fdfdfd; margin: 0 -9mm 4.5mm -6mm; padding: 9mm 10mm 6mm 22mm; min-height: 38mm; }
+  .banner h1 { margin: 0 0 4.5mm; font-size: 25pt; }
+  .banner p { margin: 0; font-size: 12pt; letter-spacing: .1em; text-transform: uppercase; line-height: 1.3; text-align: left; }
+  .main section { margin-bottom: 3.6mm; }
+  .main h2 { display: flex; align-items: center; gap: 4mm; }
+  .main h2 .ico { width: 8mm; height: 7mm; background: var(--plum); display: grid; place-items: center; flex: none; }
+  .main h2 .ico svg { width: 4.6mm; height: 4.6mm; fill: #fff; }
+  .main p { margin: 0 0 1mm; text-align: justify; }
+  .row { display: flex; justify-content: space-between; gap: 4mm; }
+  .row strong, .sub { color: var(--plum); }
+  .date { white-space: nowrap; }
+  .skills strong { color: var(--plum); display: block; margin-top: .8mm; }
+  .skills ul { margin: .3mm 0 0; padding-left: 6mm; }
+  .xp { margin-bottom: 2.4mm; }
+  .xp .row { margin-bottom: 1mm; }
+</style>
+</head>
+<body>
+  <aside class="side">
+    <img class="photo" src="photo.jpg" alt="Photo de Lucas Requena">
+
+    <section>
+      <h2>Contact</h2>
+      <div class="item">
+        <div class="label"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Téléphone:</div>
+        07 82 38 25 37
+      </div>
+      <div class="item">
+        <div class="label"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg>Adresse Email:</div>
+        <a href="mailto:l.requena@outlook.fr">l.requena@outlook.fr</a>
+      </div>
+      <div class="item">
+        <div class="label"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>GitHub:</div>
+        <a href="https://github.com/luluddof">https://github.com/luluddof</a>
+      </div>
+      <div class="item">
+        <div class="label"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-3a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8zM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.4 1.1-2.8 1.9-4zM4.3 14a8.2 8.2 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4zm.8 2h3c.3 1.3.8 2.5 1.4 3.6A8 8 0 0 1 5.1 16zm3-8h-3a8 8 0 0 1 4.3-3.6C8.9 5.5 8.4 6.7 8.1 8zM12 20c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.4-1.1 2.8-1.9 4zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4zm.3 5.6c.6-1.1 1.1-2.3 1.4-3.6h3a8 8 0 0 1-4.4 3.6zm1.7-5.6a16.5 16.5 0 0 0 0-4h3.4a8.2 8.2 0 0 1 0 4z"/></svg>Portfolio:</div>
+        <a href="https://luluddof.github.io/lucas-requena/">luluddof.github.io/lucas-requena</a>
+      </div>
+      <div class="item">
+        <div class="label"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Adresse:</div>
+        90000 Belfort
+      </div>
+      <div class="item">
+        <div class="label"><svg viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-3.3 0-10 1.7-10 5v3h20v-3c0-3.3-6.7-5-10-5z"/></svg>Âge:</div>
+        20 ans
+      </div>
+      <div class="item">
+        <div class="label"><svg viewBox="0 0 24 24"><path d="M18.9 6c-.2-.6-.8-1-1.4-1h-11c-.7 0-1.2.4-1.4 1L3 12v8c0 .6.4 1 1 1h1c.6 0 1-.4 1-1v-1h12v1c0 .6.4 1 1 1h1c.6 0 1-.4 1-1v-8zM6.5 16a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm11 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zM5 11l1.5-4.5h11L19 11z"/></svg>Permis B</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Langues</h2>
+      <ul>
+        <li>Anglais technique (niveau B2)</li>
+        <li>Espagnol (niveau A2)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Centres d'intérêt</h2>
+      <ul>
+        <li>veille informatique (<a href="https://www.youtube.com/@VisionIA-FR">Vision IA</a>, <a href="https://www.numerama.com/">Numerama</a>)</li>
+        <li>création de mini-projets informatiques</li>
+        <li>jeux de stratégie (ceux de plateau comme Risk ou Pandemic, ou version numérique comme les jeux de Paradox Interactive)</li>
+        <li>pâtisserie</li>
+      </ul>
+    </section>
+  </aside>
+
+  <main class="main">
+    <header class="banner">
+      <h1>Lucas REQUENA</h1>
+      <p>Recherche un stage dans le développement informatique</p>
+    </header>
+
+    <section>
+      <h2><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-3.3 0-10 1.7-10 5v3h20v-3c0-3.3-6.7-5-10-5z"/></svg></span>Profil</h2>
+      <p>Passionné par le développement informatique depuis le collège où j'ai notamment créé mes premiers jeux avec Scratch, je possède des connaissances dans la conception de sites ainsi qu'un niveau correct d'anglais technique.
+      Lors de mon stage de deuxième année, j'ai conçu, développé et mis en production quatre outils internes pour une entreprise.<br>
+      Je suis à la recherche d'un stage en tant que développeur informatique dans le cadre de ma troisième année de BUT (bachelor universitaire de technologie) à l'IUT informatique de Belfort-Montbéliard.</p>
+    </section>
+
+    <section>
+      <h2><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.9V17h2V9zM5 13.2v4L12 21l7-3.8v-4L12 17z"/></svg></span>Formation et diplôme</h2>
+      <div class="row"><strong>Bachelor universitaire de technologie</strong><span class="date sub">2024-2027 (en cours)</span></div>
+      <p>IUT Belfort Montbéliard Filière informatique, troisième année</p>
+      <div class="row"><strong>Baccalauréat Général</strong><span class="date sub">Juin 2024</span></div>
+      <p>Lycée Vaugelas - 73000 Chambéry<br>Spécialités mathématiques / numérique, science informatique</p>
+    </section>
+
+    <section class="skills">
+      <h2><span class="ico"><svg viewBox="0 0 24 24"><path d="M10 4h4v2h-4zm10 2h-4V4l-2-2h-4L8 4v2H4a2 2 0 0 0-2 2v4h20V8a2 2 0 0 0-2-2zm-8 9h-2v-1H2v5c0 1.1.9 2 2 2h16a2 2 0 0 0 2-2v-5h-8v1h-2z"/></svg></span>Compétences</h2>
+      <strong>Langages :</strong>
+      <ul>
+        <li>Python, Java, MySQL, HTML (assez bonne maîtrise)</li>
+        <li>CSS, C#, JavaScript (maîtrise moyenne)</li>
+        <li>Bash, C, PostgreSQL, C++ (notions)</li>
+      </ul>
+      <strong>Framework/bibliothèques :</strong>
+      Flask, Vue.js, ASP.NET Core / Blazor, Pyxel, Matplotlib, NetworkX, JUnit, JavaFX
+      <strong>Outils :</strong>
+      Git, Docker, Nginx, Godot, Unity, VS Code, PyCharm, IntelliJ IDEA, DataGrip
+      <strong>Soft skills :</strong>
+      Travail d'équipe, pragmatique, organisé, autonome
+    </section>
+
+    <section>
+      <h2><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5zm0 12.2L4 10.2v2.2l8 4 8-4v-2.2zm0 4.6-8-4v2.2l8 4 8-4v-2.2z"/></svg></span>Expériences</h2>
+
+      <div class="xp">
+        <div class="row"><strong>Stage de développeur chez De Niveau (Audit &amp; Qualité)</strong><span class="date">Mai-juillet 2026</span></div>
+        <p>Seul développeur de l'entreprise, conception, développement et mise en production de quatre outils internes : un quiz d'évaluation (Flask),
+          un outil de prospection des entreprises RGE (Node.js, Vue 3), la migration d'Odoo Enterprise vers Odoo Community, et un partage de fichiers
+          (ASP.NET Core, Blazor). Mise en ligne sur un serveur Linux avec Docker et Nginx.</p>
+      </div>
+
+      <div class="xp">
+        <div class="row"><strong>Création d'une application web “full stack”</strong><span class="date">Octobre 2025-mars 2026</span></div>
+        <p>Au sein d'une équipe de 5 étudiants, développement du front-end d'une application d'organisation d'événements en VueJS (Carcassonne autrefois).
+          Responsable de la création de 3 composants réutilisables et de l'intégration de l'API. Utilisation de Git pour le versioning et Trello pour le suivi des tâches en méthode Agile.</p>
+      </div>
+
+      <div class="xp">
+        <div class="row"><strong>Création d'un site d'e-commerce</strong><span class="date">23 janvier-22 mai 2025</span></div>
+        <p>Projet avec 5 personnes visant à la création d'un site d'e-commerce en CRUD. Pour le réaliser, nous avons utilisé Flask, MySQL ainsi que HTML.</p>
+      </div>
+
+      <div class="xp">
+        <div class="row"><strong>Stage d'observation de l'entreprise Ubicentrex</strong><span class="date">19-23 Février 2024</span></div>
+        <p>Participation à un projet visant au transfert d'un pourcentage des utilisateurs d'une version à une autre dans l'application Ubicentrex.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
