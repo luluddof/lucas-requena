@@ -145,7 +145,7 @@
       <div class="container">
         <h2 id="titre-parcours">Ma tour d'expérience</h2>
         <p class="lead">Chaque projet est une brique posée sur les précédentes : ce que j'ai appris sur l'une m'a servi pour la suivante.
-          La tour se lit <strong>de bas en haut</strong> ; <strong>cliquez sur une brique</strong> pour voir ce qu'elle contient.</p>
+          La tour se construit <strong>de bas en haut</strong> ; <strong>cliquez sur une brique</strong> pour voir ce qu'elle contient.</p>
 
         <ul class="tower__legend" aria-label="Légende des briques">
           <li><span class="swatch swatch--formation" aria-hidden="true"></span>Formation</li>
@@ -154,135 +154,131 @@
           <li><span class="swatch swatch--perso" aria-hidden="true"></span>Projet personnel</li>
         </ul>
 
-        <!-- Ordre chronologique dans le code (lu dans cet ordre par les lecteurs d'écran), affiché de bas en haut -->
-        <ol class="tower" aria-label="Mes projets, du plus ancien au plus récent">
-          <li class="brick brick--formation brick--l">
-            <details>
-              <summary><span class="brick__date">Collège</span><span class="brick__name">Premiers jeux avec Scratch</span></summary>
-              <div class="brick__info"><p>Les fondations : mes premiers jeux, faits avec Scratch. C'est là que j'ai compris que je voulais faire ça.</p></div>
-            </details>
-          </li>
-          <li class="brick brick--formation brick--m">
-            <details>
-              <summary><span class="brick__date">2022 – 2024</span><span class="brick__name">Bac maths et NSI</span></summary>
-              <div class="brick__info"><p>Baccalauréat général au lycée Vaugelas de Chambéry, spécialités mathématiques et numérique &amp; sciences informatiques : les bases de l'algorithmique et de la programmation.</p></div>
-            </details>
-          </li>
-          <li class="brick brick--stage brick--s">
-            <details>
-              <summary><span class="brick__date">Février 2024</span><span class="brick__name">Stage d'observation</span></summary>
-              <div class="brick__info"><p>Une semaine chez Ubicentrex : participation à un projet visant au transfert d'un pourcentage des utilisateurs d'une version à une autre de l'application.</p></div>
-            </details>
-          </li>
-          <li class="brick brick--univ brick--m">
-            <details>
-              <summary><span class="brick__date">Sept. – oct. 2024</span><span class="brick__name">SAÉ : site web sur Ubisoft</span></summary>
-              <div class="brick__info">
-                <p>Première SAÉ, en équipe de 5, dont j'étais le référent : un site et un rapport sur le positionnement économique d'Ubisoft.</p>
-                <p><a href="https://github.com/Lucas-Requena/SAE-S1.-05-06">Voir le dépôt</a></p>
-              </div>
-            </details>
-          </li>
-          <li class="brick brick--perso brick--s">
-            <details>
-              <summary><span class="brick__date">Janvier 2025</span><span class="brick__name">Jeu 2D sous Godot</span></summary>
-              <div class="brick__info"><p>Un petit jeu 2D pour découvrir le moteur Godot et son langage, le GDScript.</p></div>
-            </details>
-          </li>
-          <li class="brick brick--univ brick--m">
-            <details>
-              <summary><span class="brick__date">Janv. – mai 2025</span><span class="brick__name">SAÉ : boutique en ligne</span></summary>
-              <div class="brick__info">
-                <p>Projet à 5 personnes : un site d'e-commerce en CRUD, avec espace client et espace administrateur. Pour le réaliser, nous avons utilisé Flask, MySQL ainsi que HTML.</p>
-                <p><a href="https://github.com/luluddof/sae-204-propre">Voir le dépôt</a></p>
-              </div>
-            </details>
-          </li>
-          <li class="brick brick--perso brick--m">
-            <details>
-              <summary><span class="brick__date">Depuis juillet 2025</span><span class="brick__name">Traduction du mod Tech &amp; Res</span></summary>
-              <div class="brick__info">
-                <p>Traduction française d'un mod du jeu Victoria 3, publiée sur Steam et suivie à chaque nouvelle version : 19 mises à jour en 16 mois, plus de 300 abonnés.</p>
-                <p><a href="https://github.com/luluddof/tech_and_res_french">Voir le dépôt</a></p>
-              </div>
-            </details>
-          </li>
-          <li class="brick brick--univ brick--l">
-            <details>
-              <summary><span class="brick__date">Oct. 2025 – mars 2026</span><span class="brick__name">SAÉ : Carcassonne autrefois</span></summary>
-              <div class="brick__info">
-                <p>Application web « full stack » d'un événement médiéval, en équipe de 5. J'y étais responsable des activités et de leurs sessions côté front.</p>
-                <p><a href="#projet-carcassonne">Voir le projet en détail</a></p>
-              </div>
-            </details>
-          </li>
-          <li class="brick brick--perso brick--s">
-            <details>
-              <summary><span class="brick__date">Février 2026</span><span class="brick__name">Geopolitks</span></summary>
-              <div class="brick__info">
-                <p>Prototype de jeu de stratégie sous Unity, en C# : une tribu nomade qui devient un pays, sur une carte générée à chaque partie.</p>
-                <p><a href="https://github.com/luluddof/Geopolitks">Voir le dépôt</a></p>
-              </div>
-            </details>
-          </li>
-          <li class="brick brick--perso brick--s">
-            <details>
-              <summary><span class="brick__date">Mars 2026</span><span class="brick__name">Chatbot IA</span></summary>
-              <div class="brick__info">
-                <p>Petit projet Python qui transforme l'API OpenRouter en chatbot configurable, avec un contexte personnalisable.</p>
-                <p><a href="https://github.com/luluddof/iaLocalchat">Voir le dépôt</a></p>
-              </div>
-            </details>
-          </li>
-          <li class="brick brick--perso brick--m">
-            <details>
-              <summary><span class="brick__date">Mars – juin 2026</span><span class="brick__name">Empire des Nations</span></summary>
-              <div class="brick__info">
-                <p>Gestion des ressources d'un jeu de rôle entre amis : API Flask, interface Vue 3, connexion avec Discord et lancement avec Docker.</p>
-                <p><a href="https://github.com/luluddof/projet-empire-des-nation">Voir le dépôt</a></p>
-              </div>
-            </details>
-          </li>
-          <li class="brick brick--stage brick--xl">
-            <details>
-              <summary><span class="brick__date">Mai – juillet 2026</span><span class="brick__name">Stage chez De Niveau</span></summary>
-              <div class="brick__info">
-                <p>La plus grosse brique : seul développeur, j'ai conçu, développé et mis en production quatre outils internes.</p>
-                <p><a href="#projet-stage">Voir le projet en détail</a></p>
-              </div>
-            </details>
-          </li>
-          <li class="brick brick--perso brick--s">
-            <details>
-              <summary><span class="brick__date">Août 2026</span><span class="brick__name">Site vitrine Odoo</span></summary>
-              <div class="brick__info">
-                <p>La suite logique du stage : une page qui propose l'installation d'Odoo Community à des petites entreprises.</p>
-                <p><a href="https://github.com/luluddof/siteVitrineOdooLucas">Voir le dépôt</a></p>
-              </div>
-            </details>
-          </li>
-          <li class="brick brick--perso brick--l">
-            <details>
-              <summary><span class="brick__date">Depuis septembre 2026</span><span class="brick__name">Kora</span></summary>
-              <div class="brick__info">
-                <p>Mon plus gros projet personnel : un jeu de stratégie multijoueur, du feu jusqu'aux premiers villages.</p>
-                <p><a href="#projet-kora">Voir le projet en détail</a></p>
-              </div>
-            </details>
-          </li>
-          <li class="brick brick--perso brick--s">
-            <details>
-              <summary><span class="brick__date">Novembre 2026</span><span class="brick__name">Recherche P vs NP</span></summary>
-              <div class="brick__info">
-                <p>Ma veille sur l'IA, par la pratique : lui confier un problème a priori impossible pour voir jusqu'où elle peut aller.</p>
-                <p><a href="https://github.com/luluddof/pnp-recherche">Voir le dépôt</a></p>
-              </div>
-            </details>
-          </li>
-          <li class="brick brick--next brick--m">
-            <a class="brick__next" href="#contact"><span class="brick__date">2027</span><span class="brick__name">La prochaine brique : votre entreprise ?</span></a>
-          </li>
-        </ol>
+        <div class="tower-wrap">
+          <div class="tower-build">
+            <a class="tower__next" href="#contact"><span class="brick__name">La prochaine brique</span><span class="brick__date">votre entreprise ?</span></a>
+            <div class="tower__battlements" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+            <!-- Briques dans l'ordre chronologique (ordre de lecture), placées de bas en haut par la grille -->
+            <ol class="tower" aria-label="Mes projets, du plus ancien au plus récent">
+              <li class="brick brick--formation" style="grid-area:6/1/7/3;--row:0"><a href="#b-scratch" data-brick="scratch"><span class="brick__name">Scratch</span><span class="brick__date">Collège</span><span class="visually-hidden"> – Formation</span></a></li>
+              <li class="brick brick--formation" style="grid-area:6/3/7/5;--row:0"><a href="#b-bac" data-brick="bac"><span class="brick__name">Bac NSI</span><span class="brick__date">2022 – 2024</span><span class="visually-hidden"> – Formation</span></a></li>
+              <li class="brick brick--stage" style="grid-area:6/5/7/7;--row:0"><a href="#b-ubicentrex" data-brick="ubicentrex"><span class="brick__name">Stage d'observation</span><span class="brick__date">Février 2024</span><span class="visually-hidden"> – Stage</span></a></li>
+              <li class="brick brick--filler" aria-hidden="true" style="grid-area:5/1/6/2;--row:1"></li>
+              <li class="brick brick--univ" style="grid-area:5/2/6/4;--row:1"><a href="#b-ubisoft" data-brick="ubisoft"><span class="brick__name">SAÉ Ubisoft</span><span class="brick__date">Sept. – oct. 2024</span><span class="visually-hidden"> – Projet universitaire</span></a></li>
+              <li class="brick brick--perso" style="grid-area:5/4/6/6;--row:1"><a href="#b-godot" data-brick="godot"><span class="brick__name">Jeu Godot</span><span class="brick__date">Janvier 2025</span><span class="visually-hidden"> – Projet personnel</span></a></li>
+              <li class="brick brick--filler" aria-hidden="true" style="grid-area:5/6/6/7;--row:1"></li>
+              <li class="brick brick--univ" style="grid-area:4/1/5/3;--row:2"><a href="#b-boutique" data-brick="boutique"><span class="brick__name">SAÉ boutique</span><span class="brick__date">Janv. – mai 2025</span><span class="visually-hidden"> – Projet universitaire</span></a></li>
+              <li class="brick brick--perso" style="grid-area:4/3/5/5;--row:2"><a href="#b-techres" data-brick="techres"><span class="brick__name">Mod Tech &amp; Res</span><span class="brick__date">Depuis juillet 2025</span><span class="visually-hidden"> – Projet personnel</span></a></li>
+              <li class="brick brick--univ" style="grid-area:4/5/5/7;--row:2"><a href="#b-carcassonne" data-brick="carcassonne"><span class="brick__name">SAÉ Carcassonne</span><span class="brick__date">Oct. 2025 – mars 2026</span><span class="visually-hidden"> – Projet universitaire</span></a></li>
+              <li class="brick brick--filler" aria-hidden="true" style="grid-area:3/1/4/2;--row:3"></li>
+              <li class="brick brick--perso" style="grid-area:3/2/4/4;--row:3"><a href="#b-geopolitks" data-brick="geopolitks"><span class="brick__name">Geopolitks</span><span class="brick__date">Février 2026</span><span class="visually-hidden"> – Projet personnel</span></a></li>
+              <li class="brick brick--perso" style="grid-area:3/4/4/6;--row:3"><a href="#b-chatbot" data-brick="chatbot"><span class="brick__name">Chatbot IA</span><span class="brick__date">Mars 2026</span><span class="visually-hidden"> – Projet personnel</span></a></li>
+              <li class="brick brick--filler" aria-hidden="true" style="grid-area:3/6/4/7;--row:3"></li>
+              <li class="brick brick--perso" style="grid-area:2/1/3/3;--row:4"><a href="#b-empire" data-brick="empire"><span class="brick__name">Empire des Nations</span><span class="brick__date">Mars – juin 2026</span><span class="visually-hidden"> – Projet personnel</span></a></li>
+              <li class="brick brick--stage" style="grid-area:2/3/3/5;--row:4"><a href="#b-deniveau" data-brick="deniveau"><span class="brick__name">Stage De Niveau</span><span class="brick__date">Mai – juillet 2026</span><span class="visually-hidden"> – Stage</span></a></li>
+              <li class="brick brick--perso" style="grid-area:2/5/3/7;--row:4"><a href="#b-odoo" data-brick="odoo"><span class="brick__name">Site Odoo</span><span class="brick__date">Août 2026</span><span class="visually-hidden"> – Projet personnel</span></a></li>
+              <li class="brick brick--filler" aria-hidden="true" style="grid-area:1/1/2/2;--row:5"></li>
+              <li class="brick brick--perso" style="grid-area:1/2/2/4;--row:5"><a href="#b-kora" data-brick="kora"><span class="brick__name">Kora</span><span class="brick__date">Depuis sept. 2026</span><span class="visually-hidden"> – Projet personnel</span></a></li>
+              <li class="brick brick--perso" style="grid-area:1/4/2/6;--row:5"><a href="#b-pnp" data-brick="pnp"><span class="brick__name">P vs NP</span><span class="brick__date">Novembre 2026</span><span class="visually-hidden"> – Projet personnel</span></a></li>
+              <li class="brick brick--filler" aria-hidden="true" style="grid-area:1/6/2/7;--row:5"></li>
+            </ol>
+            <div class="tower__ground" aria-hidden="true"></div>
+          </div>
+
+          <div class="tower__panel" aria-live="polite">
+            <article class="brick-info brick-info--hint">
+              <p class="brick-info__meta">Mode d'emploi</p>
+              <h3>Une brique, un projet</h3>
+              <p>Les fondations en bas, le plus récent en haut. Cliquez sur une brique pour afficher son contenu ici.</p>
+            </article>
+            <article class="brick-info brick-info--formation" id="b-scratch" tabindex="-1">
+              <p class="brick-info__meta"><span class="brick-info__type">Formation</span> · Collège</p>
+              <h3>Premiers jeux avec Scratch</h3>
+              <p>Les fondations : mes premiers jeux, faits avec Scratch. C'est là que j'ai compris que je voulais faire ça.</p>
+            </article>
+            <article class="brick-info brick-info--formation" id="b-bac" tabindex="-1">
+              <p class="brick-info__meta"><span class="brick-info__type">Formation</span> · 2022 – 2024</p>
+              <h3>Bac maths et NSI</h3>
+              <p>Baccalauréat général au lycée Vaugelas de Chambéry, spécialités mathématiques et numérique &amp; sciences informatiques : les bases de l'algorithmique et de la programmation.</p>
+            </article>
+            <article class="brick-info brick-info--stage" id="b-ubicentrex" tabindex="-1">
+              <p class="brick-info__meta"><span class="brick-info__type">Stage</span> · Février 2024</p>
+              <h3>Stage d'observation chez Ubicentrex</h3>
+              <p>Une semaine en entreprise : participation à un projet visant au transfert d'un pourcentage des utilisateurs d'une version à une autre de l'application.</p>
+            </article>
+            <article class="brick-info brick-info--univ" id="b-ubisoft" tabindex="-1">
+              <p class="brick-info__meta"><span class="brick-info__type">Projet universitaire</span> · Sept. – oct. 2024</p>
+              <h3>SAÉ : site web sur Ubisoft</h3>
+              <p>Première SAÉ, en équipe de 5, dont j'étais le référent : un site et un rapport sur le positionnement économique d'Ubisoft.</p>
+              <p><a href="https://github.com/Lucas-Requena/SAE-S1.-05-06">Voir le dépôt</a></p>
+            </article>
+            <article class="brick-info brick-info--perso" id="b-godot" tabindex="-1">
+              <p class="brick-info__meta"><span class="brick-info__type">Projet personnel</span> · Janvier 2025</p>
+              <h3>Jeu 2D sous Godot</h3>
+              <p>Un petit jeu 2D pour découvrir le moteur Godot et son langage, le GDScript.</p>
+            </article>
+            <article class="brick-info brick-info--univ" id="b-boutique" tabindex="-1">
+              <p class="brick-info__meta"><span class="brick-info__type">Projet universitaire</span> · Janv. – mai 2025</p>
+              <h3>SAÉ : boutique en ligne</h3>
+              <p>Projet à 5 personnes : un site d'e-commerce en CRUD, avec espace client et espace administrateur. Pour le réaliser, nous avons utilisé Flask, MySQL ainsi que HTML.</p>
+              <p><a href="https://github.com/luluddof/sae-204-propre">Voir le dépôt</a></p>
+            </article>
+            <article class="brick-info brick-info--perso" id="b-techres" tabindex="-1">
+              <p class="brick-info__meta"><span class="brick-info__type">Projet personnel</span> · Depuis juillet 2025</p>
+              <h3>Traduction du mod Tech &amp; Res</h3>
+              <p>Traduction française d'un mod du jeu Victoria 3, publiée sur Steam et suivie à chaque nouvelle version : 19 mises à jour en 16 mois, plus de 300 abonnés.</p>
+              <p><a href="https://github.com/luluddof/tech_and_res_french">Voir le dépôt</a></p>
+            </article>
+            <article class="brick-info brick-info--univ" id="b-carcassonne" tabindex="-1">
+              <p class="brick-info__meta"><span class="brick-info__type">Projet universitaire</span> · Oct. 2025 – mars 2026</p>
+              <h3>SAÉ : Carcassonne autrefois</h3>
+              <p>Application web « full stack » d'un événement médiéval, en équipe de 5. J'y étais responsable des activités et de leurs sessions côté front.</p>
+              <p><a href="#projet-carcassonne">Voir le projet en détail</a></p>
+            </article>
+            <article class="brick-info brick-info--perso" id="b-geopolitks" tabindex="-1">
+              <p class="brick-info__meta"><span class="brick-info__type">Projet personnel</span> · Février 2026</p>
+              <h3>Geopolitks</h3>
+              <p>Prototype de jeu de stratégie sous Unity, en C# : une tribu nomade qui devient un pays, sur une carte générée à chaque partie.</p>
+              <p><a href="https://github.com/luluddof/Geopolitks">Voir le dépôt</a></p>
+            </article>
+            <article class="brick-info brick-info--perso" id="b-chatbot" tabindex="-1">
+              <p class="brick-info__meta"><span class="brick-info__type">Projet personnel</span> · Mars 2026</p>
+              <h3>Chatbot IA</h3>
+              <p>Petit projet Python qui transforme l'API OpenRouter en chatbot configurable, avec un contexte personnalisable.</p>
+              <p><a href="https://github.com/luluddof/iaLocalchat">Voir le dépôt</a></p>
+            </article>
+            <article class="brick-info brick-info--perso" id="b-empire" tabindex="-1">
+              <p class="brick-info__meta"><span class="brick-info__type">Projet personnel</span> · Mars – juin 2026</p>
+              <h3>Empire des Nations</h3>
+              <p>Gestion des ressources d'un jeu de rôle entre amis : API Flask, interface Vue 3, connexion avec Discord et lancement avec Docker.</p>
+              <p><a href="https://github.com/luluddof/projet-empire-des-nation">Voir le dépôt</a></p>
+            </article>
+            <article class="brick-info brick-info--stage" id="b-deniveau" tabindex="-1">
+              <p class="brick-info__meta"><span class="brick-info__type">Stage</span> · Mai – juillet 2026</p>
+              <h3>Stage chez De Niveau</h3>
+              <p>La plus grosse brique : seul développeur, j'ai conçu, développé et mis en production quatre outils internes.</p>
+              <p><a href="#projet-stage">Voir le projet en détail</a></p>
+            </article>
+            <article class="brick-info brick-info--perso" id="b-odoo" tabindex="-1">
+              <p class="brick-info__meta"><span class="brick-info__type">Projet personnel</span> · Août 2026</p>
+              <h3>Site vitrine Odoo</h3>
+              <p>La suite logique du stage : une page qui propose l'installation d'Odoo Community à des petites entreprises.</p>
+              <p><a href="https://github.com/luluddof/siteVitrineOdooLucas">Voir le dépôt</a></p>
+            </article>
+            <article class="brick-info brick-info--perso" id="b-kora" tabindex="-1">
+              <p class="brick-info__meta"><span class="brick-info__type">Projet personnel</span> · Depuis sept. 2026</p>
+              <h3>Kora</h3>
+              <p>Mon plus gros projet personnel : un jeu de stratégie multijoueur, du feu jusqu'aux premiers villages.</p>
+              <p><a href="#projet-kora">Voir le projet en détail</a></p>
+            </article>
+            <article class="brick-info brick-info--perso" id="b-pnp" tabindex="-1">
+              <p class="brick-info__meta"><span class="brick-info__type">Projet personnel</span> · Novembre 2026</p>
+              <h3>Recherche P vs NP</h3>
+              <p>Ma veille sur l'IA, par la pratique : lui confier un problème a priori impossible pour voir jusqu'où elle peut aller.</p>
+              <p><a href="https://github.com/luluddof/pnp-recherche">Voir le dépôt</a></p>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
 

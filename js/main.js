@@ -70,16 +70,35 @@
     sections.forEach(function (s) { spy.observe(s); });
   }
 
-  /* ---------- Tour d'expérience : les briques tombent à la première apparition ---------- */
-  var tower = document.querySelector('.tower');
-  if (tower) {
-    Array.prototype.forEach.call(tower.children, function (brick, i) { brick.style.setProperty('--i', i); });
+  /* ---------- Tour d'expérience ---------- */
+  var towerBuild = document.querySelector('.tower-build');
+  var panel = document.querySelector('.tower__panel');
+  if (towerBuild && panel) {
+    // Construction rangée par rangée à la première apparition
     if ('IntersectionObserver' in window) {
       var build = new IntersectionObserver(function (entries) {
-        if (entries[0].isIntersecting) { tower.classList.add('is-building'); build.disconnect(); }
-      }, { threshold: 0.15 });
-      build.observe(tower);
+        if (entries[0].isIntersecting) { towerBuild.classList.add('is-building'); build.disconnect(); }
+      }, { threshold: 0.2 });
+      build.observe(towerBuild);
     }
+
+    // Une brique cliquée affiche sa fiche dans le panneau (sans JS, le lien mène à la fiche dans la liste)
+    var infos = panel.querySelectorAll('.brick-info');
+    var bricks = towerBuild.querySelectorAll('a[data-brick]');
+    panel.querySelector('.brick-info--hint').classList.add('is-active');
+    towerBuild.addEventListener('click', function (e) {
+      var link = e.target.closest('a[data-brick]');
+      if (!link) return;
+      e.preventDefault();
+      var target = document.getElementById('b-' + link.dataset.brick);
+      Array.prototype.forEach.call(infos, function (el) { el.classList.toggle('is-active', el === target); });
+      Array.prototype.forEach.call(bricks, function (b) {
+        if (b === link) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+      });
+      // Sur mobile, le panneau est sous la tour : on l'amène à l'écran
+      var r = target.getBoundingClientRect();
+      if (r.top < 0 || r.bottom > window.innerHeight) target.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    });
   }
 
   /* ---------- Formulaire de contact ---------- */

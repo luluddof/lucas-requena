@@ -326,97 +326,126 @@ main:focus { outline: none; }
 /* Cibles tactiles ≥ 44 px pour les liens de contact (les liens dans le texte courant en sont exemptés) */
 .contact__list a, .project__links a { display: inline-flex; align-items: center; min-height: 44px; }
 
-/* ---------- Tour d'expérience ---------- */
+/* ---------- Tour d'expérience : une vraie tour maçonnée ---------- */
 :root {
-  --brick-formation: #e6ddd3; --brick-formation-text: #2c221c;
+  --brick-formation: #e2d6c8; --brick-formation-text: #2c221c;
   --brick-univ: #8b3a74;      --brick-univ-text: #ffffff;
   --brick-stage: #542344;     --brick-stage-text: #ffffff;
-  --brick-perso: #fbf3f8;     --brick-perso-text: #2c221c; --brick-perso-border: #c7a3bb;
+  --brick-perso: #f3e3ee;     --brick-perso-text: #2c221c;
+  --brick-filler: #cfc3cb;
+  --mortar: #b5a9b1;
+  --stone: #9d8f99;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --brick-formation: #4a4038; --brick-formation-text: #f4ece4;
+    --brick-formation: #5a4d42; --brick-formation-text: #f4ece4;
     --brick-univ: #9c4a86; --brick-stage: #6a2c57;
-    --brick-perso: #2c2130; --brick-perso-text: #f1eaf0; --brick-perso-border: #7d5f78;
+    --brick-perso: #3e2d40; --brick-perso-text: #f1eaf0;
+    --brick-filler: #2c232e; --mortar: #120d14; --stone: #4a3d4c;
   }
 }
 :root[data-theme="dark"] {
-  --brick-formation: #4a4038; --brick-formation-text: #f4ece4;
+  --brick-formation: #5a4d42; --brick-formation-text: #f4ece4;
   --brick-univ: #9c4a86; --brick-stage: #6a2c57;
-  --brick-perso: #2c2130; --brick-perso-text: #f1eaf0; --brick-perso-border: #7d5f78;
+  --brick-perso: #3e2d40; --brick-perso-text: #f1eaf0;
+  --brick-filler: #2c232e; --mortar: #120d14; --stone: #4a3d4c;
 }
 
 .tower__legend { display: flex; flex-wrap: wrap; gap: 8px 20px; list-style: none; padding: 0; margin: 0 0 8px; font-size: .95rem; }
 .tower__legend li { display: inline-flex; align-items: center; gap: 8px; }
-.swatch { width: 22px; height: 14px; border-radius: 3px; }
-.swatch--formation { background: var(--brick-formation); border: 1px solid var(--border); }
+.swatch { width: 24px; height: 14px; border-radius: 2px; box-shadow: inset 0 -3px 0 rgb(0 0 0 / .18); }
+.swatch--formation { background: var(--brick-formation); }
 .swatch--univ { background: var(--brick-univ); }
 .swatch--stage { background: var(--brick-stage); }
-.swatch--perso { background: var(--brick-perso); border: 2px solid var(--brick-perso-border); }
+.swatch--perso { background: var(--brick-perso); outline: 1px solid var(--mortar); }
 
+.tower-wrap {
+  display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr); gap: clamp(24px, 4vw, 48px);
+  align-items: start; margin-top: 28px;
+}
+.tower-build { display: flex; flex-direction: column; align-items: center; }
+
+/* La brique fantôme posée au sommet : l'étape suivante */
+.tower__next {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  width: 36%; min-height: 56px; margin-bottom: 14px; padding: 6px 10px; text-align: center;
+  color: var(--accent); text-decoration: none; border: 2px dashed var(--accent); border-radius: 3px;
+  transition: background-color .2s, transform .2s;
+}
+.tower__next:hover { color: var(--accent); background: var(--accent-soft); text-decoration: none; transform: translateY(-2px); }
+
+/* Créneaux, comme sur les remparts */
+.tower__battlements { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0 9%; width: 100%; padding: 0 0 0; }
+.tower__battlements span {
+  height: 26px; background: var(--stone); border: 5px solid var(--mortar); border-bottom: 0;
+  box-shadow: inset 0 -4px 0 rgb(0 0 0 / .15);
+}
+
+/* Le mur : la grille de 6 demi-briques, le fond fait office de mortier */
 .tower {
-  list-style: none; margin: 28px auto 0; padding: 0 0 10px; max-width: 660px;
-  display: flex; flex-direction: column-reverse; align-items: center; gap: 6px;
-  border-bottom: 8px solid var(--brick-formation-text); border-radius: 0 0 4px 4px;
-  opacity: .999; /* crée un contexte de rendu propre pour l'animation */
+  list-style: none; margin: 0; padding: 5px; width: 100%;
+  display: grid; grid-template-columns: repeat(6, 1fr); grid-auto-rows: minmax(64px, auto); gap: 5px;
+  background: var(--mortar);
 }
-.brick { width: 74%; }
-.brick--xl { width: 100%; }
-.brick--l { width: 88%; }
-.brick--s { width: 60%; }
-.brick:nth-child(4n+1) { translate: -4% 0; }
-.brick:nth-child(4n+3) { translate: 4% 0; }
-
-.brick summary, .brick__next {
-  display: flex; align-items: center; gap: 4px 12px; flex-wrap: wrap;
-  min-height: 52px; padding: 8px 40px 8px 16px; position: relative;
-  border-radius: 6px; cursor: pointer; list-style: none;
-  box-shadow: inset 0 -5px 0 rgb(0 0 0 / .16), inset 0 2px 0 rgb(255 255 255 / .14);
-  transition: filter .2s, translate .2s;
+.brick { display: flex; min-width: 0; }
+.brick a {
+  flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 2px;
+  padding: 8px 10px; border-radius: 2px; text-decoration: none; text-align: center; line-height: 1.15;
+  box-shadow: inset 0 -5px 0 rgb(0 0 0 / .18), inset 0 2px 0 rgb(255 255 255 / .18);
+  transition: filter .2s, transform .15s;
 }
-.brick summary::-webkit-details-marker { display: none; }
-.brick summary::after {
-  content: "+"; position: absolute; right: 14px; top: 50%; translate: 0 -52%;
-  font-size: 1.4rem; font-weight: 700; line-height: 1;
+.brick a:hover { filter: brightness(1.1); text-decoration: none; }
+.brick a:active { transform: translateY(1px); }
+.brick a[aria-current="true"] { outline: 3px solid var(--accent); outline-offset: -3px; filter: brightness(1.08); }
+.brick__name { font-weight: 700; font-size: .95rem; overflow-wrap: anywhere; }
+.brick__date { font-size: .78rem; opacity: .85; }
+
+.brick--formation a { background: var(--brick-formation); color: var(--brick-formation-text); }
+.brick--univ a { background: var(--brick-univ); color: var(--brick-univ-text); }
+.brick--stage a { background: var(--brick-stage); color: var(--brick-stage-text); }
+.brick--perso a { background: var(--brick-perso); color: var(--brick-perso-text); }
+.brick--filler { background: var(--brick-filler); border-radius: 2px; box-shadow: inset 0 -5px 0 rgb(0 0 0 / .14); }
+
+.tower__ground { width: 112%; height: 10px; border-radius: 3px; background: var(--stone); }
+
+/* Panneau de détail */
+.tower__panel { position: sticky; top: calc(var(--header-h) + 24px); }
+.brick-info {
+  background: var(--surface); border: 1px solid var(--border); border-left: 6px solid var(--brick-perso);
+  border-radius: var(--radius); padding: 20px 24px; box-shadow: var(--shadow); margin-bottom: 16px;
 }
-.brick details[open] summary::after { content: "–"; }
-.brick summary:hover { filter: brightness(1.08); }
-.brick__date { font-family: var(--mono); font-size: .8rem; opacity: .85; }
-.brick__name { font-weight: 700; line-height: 1.25; }
+.brick-info > :last-child { margin-bottom: 0; }
+.brick-info--formation { border-left-color: var(--brick-formation); }
+.brick-info--univ { border-left-color: var(--brick-univ); }
+.brick-info--stage { border-left-color: var(--brick-stage); }
+.brick-info--hint { border-left-color: var(--accent); }
+.brick-info__meta { font-size: .9rem; color: var(--muted); margin-bottom: .4em; }
+.brick-info__type { font-weight: 700; color: var(--highlight); }
+.brick-info:focus { outline: none; }
+/* Avec JavaScript, une seule fiche à la fois ; sans JavaScript, toutes les fiches restent lisibles en liste */
+.js .tower__panel .brick-info { display: none; }
+.js .tower__panel .brick-info.is-active { display: block; }
 
-.brick--formation summary { background: var(--brick-formation); color: var(--brick-formation-text); }
-.brick--univ summary { background: var(--brick-univ); color: var(--brick-univ-text); }
-.brick--stage summary { background: var(--brick-stage); color: var(--brick-stage-text); }
-.brick--perso summary { background: var(--brick-perso); color: var(--brick-perso-text); border: 2px solid var(--brick-perso-border); }
-.brick details[open] summary { border-radius: 6px 6px 0 0; }
-
-.brick__info {
-  padding: 12px 16px 4px; font-size: 1rem;
-  background: var(--surface); color: var(--text);
-  border: 1px solid var(--border); border-top: 0; border-radius: 0 0 6px 6px;
-}
-.brick__info p { margin-bottom: .6em; }
-
-.brick__next {
-  color: var(--accent); text-decoration: none; background: transparent;
-  border: 2px dashed var(--accent); box-shadow: none; cursor: pointer;
-}
-.brick__next:hover { color: var(--accent); background: var(--accent-soft); text-decoration: none; }
-.brick__next::after { content: "→"; position: absolute; right: 14px; top: 50%; translate: 0 -50%; font-weight: 700; }
-
-/* Les briques tombent une à une à la première apparition (déplacement seulement : le contenu reste toujours visible) */
+/* Construction : les rangées se posent une à une, du bas vers le haut (déplacement seulement, le contenu reste visible) */
 @media (prefers-reduced-motion: no-preference) {
-  .tower.is-building .brick { animation: brick-drop .55s cubic-bezier(.3, 1.35, .5, 1) both; animation-delay: calc(var(--i, 0) * 70ms); }
+  .tower-build.is-building .brick { animation: brick-drop .5s cubic-bezier(.3, 1.3, .5, 1) both; animation-delay: calc(var(--row, 0) * 160ms); }
+  .tower-build.is-building .tower__battlements { animation: brick-drop .5s cubic-bezier(.3, 1.3, .5, 1) both; animation-delay: 1000ms; }
+  .tower-build.is-building .tower__next { animation: brick-drop .6s cubic-bezier(.3, 1.3, .5, 1) both; animation-delay: 1200ms; }
 }
-@keyframes brick-drop { from { transform: translateY(-70px); } }
+@keyframes brick-drop { from { transform: translateY(-80px); } }
 
-@media (max-width: 760px) {
-  .brick { width: 92%; }
-  .brick--xl { width: 100%; }
-  .brick--l { width: 96%; }
-  .brick--s { width: 86%; }
-  .brick:nth-child(4n+1) { translate: -2% 0; }
-  .brick:nth-child(4n+3) { translate: 2% 0; }
+@media (max-width: 860px) {
+  .tower-wrap { grid-template-columns: 1fr; }
+  .tower-build { max-width: 560px; width: 100%; margin-inline: auto; }
+  .tower__panel { position: static; }
+}
+@media (max-width: 480px) {
+  .tower { grid-auto-rows: minmax(58px, auto); gap: 4px; padding: 4px; }
+  .brick a { padding: 6px 4px; }
+  .brick__name { font-size: .8rem; }
+  .brick__date { font-size: .68rem; }
+  .tower__next { width: 52%; }
+  .tower__ground { width: 104%; }
 }
 
 /* Deux captures dans une même fiche projet */
