@@ -446,3 +446,22 @@ main:focus { outline: none; }
   border: 2px dashed var(--accent); box-shadow: none;
 }
 .brick--next a:hover { background: var(--accent-soft); filter: none; }
+
+/* « Pourquoi une tour ? » */
+.tower__why { margin: -4px 0 18px; max-width: 65ch; }
+.tower__why summary {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding-right: 8px;
+  cursor: pointer; list-style: none; font-weight: 600; color: var(--accent);
+}
+.tower__why summary::-webkit-details-marker { display: none; }
+.tower__why-icon {
+  display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%;
+  background: var(--accent); color: var(--accent-contrast); font-weight: 700; font-size: .95rem;
+  transition: transform .2s;
+}
+.tower__why summary:hover .tower__why-icon { transform: scale(1.1); }
+.tower__why[open] .tower__why-icon { transform: rotate(-12deg); }
+.tower__why p {
+  margin: 6px 0 0; padding: 14px 18px; background: var(--surface);
+  border: 1px solid var(--border); border-left: 5px solid var(--accent); border-radius: 10px;
+}
